@@ -6,6 +6,13 @@
 <title>Wi-Fi Test | DVD Screensaver</title>
 <meta name="claude:search" content="A classic bouncing-logo DVD screensaver. A logo drifts around a black screen and changes color each time it touches an edge. After about 15 edge touches a message pops up and the page measures the viewer's internet speed (ping, download, upload). Also known as the bouncing DVD logo or corner-hit screensaver.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 500 500%22%3E%3Cg fill=%22none%22 stroke=%22%23e97363%22 stroke-width=%2240%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M40 190A290 290 0 0 1 460 190%22/%3E%3Cpath d=%22M100 250A205 205 0 0 1 400 250%22/%3E%3Cpath d=%22M160 325A111 111 0 0 1 340 325%22/%3E%3C/g%3E%3Ccircle cx=%22250%22 cy=%22388%22 r=%2240%22 fill=%22%23e97363%22/%3E%3C/svg%3E">
+<meta name="description" content="DVDの待機画面のようにロゴが跳ね回る、遊び心のあるWi-Fi・インターネット回線速度テスト。ロゴが画面の端に15回触れると、Ping・ダウンロード・アップロード速度を無料で測定します。登録不要。">
+<link rel="canonical" href="https://dvd.rec877.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#000000">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image:alt" content="Wi-Fi Test | DVD Screensaver">
+<meta name="twitter:image:alt" content="Wi-Fi Test | DVD Screensaver">
 <meta property="og:site_name" content="Wi-Fi Test">
 <meta property="og:title" content="Wi-Fi Test | DVD Screensaver">
 <meta property="og:description" content="A Wi-Fi measurement site with a DVD screensaver-style design that one person rated as the best in the McDonald Islands.">
@@ -19,28 +26,42 @@
 
 <style>
 :root{--bg:#000;--fg:#fff}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hidden;font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Wi-Fi Test | DVD Screensaver","url":"https://dvd.rec877.com/","description":"DVDの待機画面のようにロゴが跳ね回る、遊び心のあるWi-Fi・インターネット回線速度テスト。ロゴが画面の端に15回触れると、Ping・ダウンロード・アップロード速度を無料で測定します。登録不要。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":["ja","en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"Rec877Dev"}}
+</script>
 </head>
 <body>
 <style>
-#stage{position:fixed;inset:0}
+#stage{position:relative;height:100vh;height:100svh;overflow:hidden}
 #logo{position:absolute;left:0;top:0;width:180px;aspect-ratio:330/146;will-change:transform;background-color:#ff3b30;-webkit-mask:url("data:image/png;base64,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") center/contain no-repeat;mask:url("data:image/png;base64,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") center/contain no-repeat;user-select:none}
-#hud{position:fixed;left:12px;top:10px;font:600 14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#888;z-index:2}
-#reset{position:fixed;right:12px;top:8px;z-index:2;background:#111;color:#bbb;border:1px solid #333;border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+#hud{position:absolute;left:12px;top:10px;font:600 14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#888;z-index:2}
+#reset{position:absolute;right:12px;top:8px;z-index:2;background:#111;color:#bbb;border:1px solid #333;border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
 #reset:hover{color:#fff;border-color:#666}
 </style>
-<div id="stage"><div id="logo" role="img" aria-label="DVD"></div></div>
+<main>
+<section id="stage" aria-label="DVD screensaver">
+<h1 id="title">Wi-Fi Test | DVD Screensaver</h1>
+<div id="logo" role="img" aria-label="DVD"></div>
+<noscript><p style="position:absolute;top:40%;left:0;right:0;text-align:center;color:#ccc">このページの速度テストにはJavaScriptが必要です。/ JavaScript is required.</p></noscript>
 <div id="hud">Loading... <span id="count">0</span> / 15</div>
 <button id="reset" type="button">reset test</button>
+<a id="hint" href="#about">About / 説明 ▼</a>
 
 <style>
-#msg{position:fixed;inset:0;z-index:3;display:none;align-items:center;justify-content:center;padding:24px;
+#title{position:absolute;bottom:46px;left:0;right:0;margin:0;text-align:center;font:600 13px/1.4 system-ui,sans-serif;color:#777;letter-spacing:.04em;pointer-events:none;z-index:1}
+#hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:2;color:#999;background:#111;border:1px solid #333;border-radius:999px;padding:5px 14px;font:600 13px/1.4 system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+#hint:hover{color:#fff;border-color:#666}
+</style>
+<style>
+#msg{position:absolute;inset:0;z-index:3;display:none;align-items:center;justify-content:center;padding:24px;
   pointer-events:none;text-align:center}
 #msg.show{display:flex}
-#msg div{background:rgba(0,0,0,.78);border:2px solid #34c759;border-radius:16px;padding:22px 28px;max-width:90vw;
+#msg>div{background:rgba(0,0,0,.78);border:2px solid #34c759;border-radius:16px;padding:22px 28px;max-width:90vw;
   font:800 clamp(20px,4.6vw,48px)/1.3 system-ui,sans-serif;color:#34c759;word-break:break-word;
   animation:pop .4s ease-out}
 #wifi{width:clamp(64px,12vw,120px);height:auto;margin-bottom:8px}
@@ -50,6 +71,70 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hid
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 </style>
 <div id="msg" role="status"><div><img id="wifi" alt="" src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 500 500%22%3E%3Cg fill=%22none%22 stroke=%22%23e97363%22 stroke-width=%2240%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M40 190A290 290 0 0 1 460 190%22/%3E%3Cpath d=%22M100 250A205 205 0 0 1 400 250%22/%3E%3Cpath d=%22M160 325A111 111 0 0 1 340 325%22/%3E%3C/g%3E%3Ccircle cx=%22250%22 cy=%22388%22 r=%2240%22 fill=%22%23e97363%22/%3E%3C/svg%3E"><br>All good! ur wifi is really good!!!!!!!!!!!!!!!!!!<br><div id="speed"><div>Ping　　　<b id="sp-ping">-</b></div><div>↓ Download <b id="sp-down">-</b></div><div>↑ Upload　　<b id="sp-up">-</b></div><div id="sp-note"></div></div></div></div>
+</section>
+
+<style>
+#about{max-width:820px;margin:0 auto;padding:64px 20px 24px;font:400 16px/1.9 system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;color:#d8d8d8}
+#about h2{font-size:22px;line-height:1.5;margin:44px 0 12px;color:#fff;border-left:4px solid #34c759;padding-left:10px;scroll-margin-top:16px}
+#about h2:first-child{margin-top:0}
+#about h3{font-size:16px;margin:22px 0 4px;color:#fff}
+#about p,#about li,#about dd{margin:0 0 10px}
+#about dt{font-weight:700;color:#fff;margin-top:14px}
+#about dd{margin-left:0}
+#about ol,#about ul{padding-left:22px;margin:0 0 10px}
+#about a,footer a{color:#7cc4ff}
+#about .note{font-size:14px;color:#9a9a9a}
+footer{max-width:820px;margin:0 auto;padding:24px 20px 56px;border-top:1px solid #222;color:#888;font:13px/1.9 system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+</style>
+<section id="about" aria-label="About this site">
+<h2>このサイトについて</h2>
+<p>「Wi-Fi Test | DVD Screensaver」は、昔なつかしいDVDプレーヤーの待機画面のようにロゴが画面を跳ね回る、遊び心のあるインターネット回線速度テストです。ロゴが画面の端に15回触れると、お使いの回線の <strong>Ping（応答時間）</strong>・<strong>ダウンロード速度</strong>・<strong>アップロード速度</strong>の測定が自動で始まります。無料・登録不要で、PCでもスマートフォンでも使えます。</p>
+
+<h2>使い方</h2>
+<ol>
+<li>ページを開くと、ロゴが画面の中を動き始めます。</li>
+<li>左上のカウンターが「15 / 15」になるまで待ちます（ロゴは端に触れるたびに色が変わります）。</li>
+<li>メッセージとあわせて、Ping・ダウンロード・アップロードの測定結果が表示されます。</li>
+<li>もう一度測りたいときは、右上の「reset test」を押してください。</li>
+</ol>
+
+<h2>測定する項目</h2>
+<dl>
+<dt>Ping（ms）</dt>
+<dd>データが往復するのにかかる時間です。小さいほど反応が速く、オンラインゲームやビデオ通話の快適さに影響します。</dd>
+<dt>ダウンロード速度（Mbps）</dt>
+<dd>インターネットからデータを受け取る速さです。動画の視聴やWebページの表示、ファイルの取得に関係します。HD画質の動画ならおよそ5Mbps、4K画質ならおよそ15〜25Mbpsが目安です。</dd>
+<dt>アップロード速度（Mbps）</dt>
+<dd>データを送り出す速さです。ビデオ通話、写真や動画の投稿、クラウドへの保存に関係します。</dd>
+</dl>
+
+<h2>測定の仕組みと注意点</h2>
+<ul>
+<li>測定には Cloudflare の速度テスト用サーバー（speed.cloudflare.com）を使います。測定中は、お使いのブラウザがそのサーバーと直接通信します。</li>
+<li>通信量は、ダウンロードで最大約80MB、アップロードで最大約30MBです。回線が速いほど多く使うので、従量制のモバイル回線では注意してください。</li>
+<li>結果は目安です。Wi-Fiの電波状況、端末の性能、ブラウザ、回線の混雑、サーバーまでの距離によって変わります。より正確に調べたいときは、有線接続にして他の通信を止め、何度か測ってみてください。</li>
+</ul>
+
+<h2 id="privacy">プライバシーについて</h2>
+<p>このページは、測定結果をサーバーに保存したり送信したりしません。広告やトラッキング用のCookieも使っていません。ただし、測定のために Cloudflare のサーバーと通信するので、IPアドレスなど通常の通信情報がCloudflareに届きます。取り扱いは <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare のプライバシーポリシー</a>に従います。</p>
+
+<h2>よくある質問</h2>
+<h3>なぜDVDのロゴなのですか？</h3>
+<p>画面の端に当たって跳ね返る、DVDプレーヤーの待機画面をモチーフにしたパロディです。測定を待つあいだ、ロゴが角に当たるかどうかを眺めて楽しめます。</p>
+<h3>結果が「-」のまま表示されません。</h3>
+<p>広告ブロッカー、VPN、会社や学校のネットワークなどが speed.cloudflare.com への通信を止めている可能性があります。拡張機能を無効にするか、別のネットワークで試してください。</p>
+<h3>料金はかかりますか？</h3>
+<p>いいえ、無料です。登録やログインも必要ありません。</p>
+
+<h2 lang="en">About (English)</h2>
+<p lang="en">Wi-Fi Test | DVD Screensaver is a playful, browser-based internet speed test. A logo bounces around the screen like a classic DVD standby screen, and once it has touched the screen edges 15 times, the page measures your ping, download speed and upload speed using Cloudflare's speed test servers. It is free, needs no sign-up, and does not store your results. A measurement uses up to about 110 MB of data.</p>
+<p lang="en" class="note">The DVD logo is a trademark of DVD Format/Logo Licensing Corporation, and Wi-Fi is a trademark of Wi-Fi Alliance. This site is an unofficial parody and is not affiliated with either organization.</p>
+</section>
+</main>
+<footer>
+<div>© 2026 Rec877Dev ・ <a href="https://dvd.rec877.com/">dvd.rec877.com</a> ・ <a href="#about">About</a> ・ <a href="#privacy">Privacy</a></div>
+<div>DVDロゴはDVD Format/Logo Licensing Corporationの商標、Wi-FiはWi-Fi Allianceの商標です。本サイトは両団体とは無関係の非公式なパロディです。</div>
+</footer>
 
 <script>
 (function(){
@@ -58,11 +143,13 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hid
   var logo = document.getElementById('logo');
   var countEl = document.getElementById('count');
   var msg = document.getElementById('msg');
+  var stage = document.getElementById('stage');
+  var visible = true;
   var W, H, w = 180, h = 80;
   var x, y, vx, vy, hits, ci, last;
 
   function measure(){
-    W = window.innerWidth; H = window.innerHeight;
+    W = stage.clientWidth; H = stage.clientHeight;
     w = logo.offsetWidth; h = logo.offsetHeight;
     if (x > W - w) x = Math.max(0, W - w);
     if (y > H - h) y = Math.max(0, H - h);
@@ -88,6 +175,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hid
     if (hits === TARGET){ msg.classList.add('show'); runSpeedTest(); }
   }
   function frame(t){
+    if (!visible){ last = 0; requestAnimationFrame(frame); return; }   // 画面外では停止
     if (!last) last = t;
     var dt = Math.min(0.05, (t - last) / 1000);
     last = t;
@@ -178,6 +266,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hid
         (c && c.downlink ? 'ブラウザの推定下り速度: ' + c.downlink + ' Mbps' : '');
     }
   }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ visible = e[0].isIntersecting; }).observe(stage);
   window.addEventListener('resize', measure);
   document.getElementById('reset').addEventListener('click', reset);
   reset();
